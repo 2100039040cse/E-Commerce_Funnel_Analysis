@@ -53,8 +53,8 @@ The goal is to understand user behavior, improve conversion rates, and provide a
 ---
 
 ## 📈 Insights
-- Majority of drop-offs occur at the **Add to Cart → Checkout** stage.
-- Mobile users show a higher bounce rate compared to desktop users.
+- Majority of drop-offs occur at the **Checkout → Purchase** stage.
+- Desktop users show a higher bounce rate compared to Mobile users.
 - Email marketing channels have the highest conversion rate.
 - Electronics category generates the highest revenue.
 
